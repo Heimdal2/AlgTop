@@ -1,0 +1,71 @@
+\documentclass{article}
+\usepackage[utf8]{inputenc}
+\usepackage{tasks}
+\usepackage{amssymb}
+\usepackage{amsfonts}
+\usepackage{amsmath}
+\usepackage{amsthm}
+\usepackage{blindtext}
+\usepackage{titlesec}
+\usepackage{mathtools}
+\usepackage{tikz,pgf,tikz-cd,graphicx}
+\usepackage{natbib,doi}
+
+\bibliographystyle{unsrtnat}
+
+\newcommand{\Hred}{\tilde{H}}
+
+\newcommand{\lngl}{\langle}
+\newcommand{\rngl}{\rangle}
+\newcommand{\lopen}[2]{\ensuremath{(#1,#2]}}
+\newcommand{\ropen}[2]{\ensuremath{[#1,#2)}}
+\newcommand{\GInt}[1]{\langle #1\rangle}
+
+\newcommand{\monicto}{\hookrightarrow}
+\newcommand{\epito}{\twoheadrightarrow}
+\newcommand{\xto}[1]{\xrightarrow{#1}}
+\newcommand{\id}{\textnormal{id}}
+
+\newcommand{\Ob}{\textnormal{Ob}}
+
+\newcommand{\Vect}{\textnormal{\textbf{Vect}}}
+\newcommand{\vect}{\textnormal{\textbf{vect}}}
+\newcommand{\Top}{\textnormal{\textbf{Top}}}
+\newcommand{\Filt}[1]{\textnormal{\textbf{Filt($#1$)}}}
+\newcommand{\Set}{\textnormal{\textbf{Set}}}
+\newcommand{\Rbold}{\textnormal{\textbf{R}}}
+\newcommand{\Topinc}{\Top_\textnormal{\textbf{inc}}}
+\newcommand{\Pers}{\vect_k^\Rbold}
+
+\newcommand{\op}{\textnormal{op}}
+
+\newcommand{\im}{\textnormal{im}\,}
+\newcommand{\coim}{\textnormal{coim}\,}
+\newcommand{coker}{\textnormal{coker}\,}
+
+\newtheorem{teorem}{Teorem}[subsection]
+\newtheorem{definisjon}{Definisjon}[subsection]
+\newtheorem{korollar}{Korollar}[subsection]
+\newtheorem{proposisjon}{Proposisjon}[subsection]
+\newtheorem{eksempel}{Eksempel}[subsection]
+\newtheorem{bemerk}{Bemerk}[subsection]
+
+\newcommand{\eps}{\varepsilon}
+
+\begin{document}
+\section*{Oppgave 2.1.16}
+Verify that $f\simeq g$ implies $f_*=g_*$ for induced
+homomorphisms of reduced homology groups.\\\\
+For $n>0$ we already have that $f_*=g_*$ as
+$\Hred_n(X)\cong H_n(X)$.\\
+For $n=0$ we let
+$\tilde{f},\tilde{g}:\Hred_0(X)\to\Hred_0(Y)$ and
+$f_*,g_*: H_0(X)\to H_0(Y)$. Again we know that $f_*=g_*$
+and $\Hred_0(X)\subset H_0(X)$. Let
+$[\alpha]\in\Hred_0(X)$, which means that $[\alpha]\in
+H_0(X)$ aswell. $\tilde{f}_*([\alpha]) = [f_#(\alpha)]$
+this is the same definition for $f_*$, therefore we have
+\[[f_#(\alpha)] = f_*([\alpha])\]
+and as noted $f_*=g_*$ 
+\end{document}
+
